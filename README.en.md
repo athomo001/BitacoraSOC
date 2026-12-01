@@ -6,6 +6,8 @@
 
 Web platform for SOC operations with an operational logbook, shift checklists, escalation, auditing, backup, integrations and an embedded complements (plugins) module.
 
+<a href="https://github.com/sponsors/athomo001"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub Sponsors" /></a>
+
 > Project status: stable. Always validate flows in a test environment before moving to formal operation.
 >
 > Current reference version (per `CHANGELOG.md`): **v1.8.1**
